@@ -5,8 +5,16 @@ void main() {
   runApp(const MyApp());
 }
 
-class MyApp extends StatelessWidget {
+class MyApp extends StatefulWidget {
   const MyApp({super.key});
+
+  @override
+  State<MyApp> createState() => _MyAppState();
+}
+
+class _MyAppState extends State<MyApp> {
+  bool isDarkMode = false;
+
 
   @override
   Widget build(BuildContext context) {
@@ -16,10 +24,32 @@ class MyApp extends StatelessWidget {
         colorSchemeSeed: Colors.blue,
         useMaterial3: true,
       ),
+      darkTheme: ThemeData(
+        brightness: Brightness.dark,
+        colorSchemeSeed: Colors.blue,
+        useMaterial3: true,
+      ),
+      themeMode: isDarkMode
+          ? ThemeMode.dark
+          : ThemeMode.light,
       home: Scaffold(
         appBar: AppBar(
           title: const Text('Developer Card'),
           centerTitle: true,
+          actions: [
+            IconButton(
+              icon: Icon(
+                isDarkMode
+                    ? Icons.light_mode
+                    : Icons.dark_mode,
+              ),
+              onPressed: () {
+                setState(() {
+                  isDarkMode = !isDarkMode;
+                });
+              },
+            ),
+          ],
         ),
         body: Center(
           child: SingleChildScrollView(
