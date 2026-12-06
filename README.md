@@ -1,17 +1,85 @@
-# first_app
+# Практична робота №3. Hello World в Flutter
 
-A new Flutter project.
+## Варіант 1 — Візитівка розробника
 
-## Getting Started
+## Опис проєкту
 
-This project is a starting point for a Flutter application.
+Мобільний та вебзастосунок, розроблений
+за допомогою Flutter і мови Dart.
+Застосунок представляє персональну
+картку розробника.
 
-A few resources to get you started if this is your first Flutter project:
+## Функціональні можливості
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Відображення імені розробника.
+- Відображення аватара.
+- Контактна інформація.
+- Перемикання світлої та темної теми.
+- Використання компонента ContactCard.
+- Підтримка Android та Web.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Використані технології
+
+- Flutter
+- Dart
+- Android Studio
+- Material Design 3
+- Git та GitHub
+
+## Запуск проєкту
+
+Для встановлення залежностей:
+
+```bash
+flutter pub get
+```
+
+Для запуску у браузері:
+
+```bash
+flutter run -d chrome
+```
+
+## Тестування
+
+Застосунок перевірено на емуляторі
+Android Pixel 4 та у браузері Google Chrome.
+Світла і темна теми працюють.
+
+## Автор
+
+Віталій Шалівський
+
+## Структура проєкту
+
+Основний програмний код розміщено у папці lib:
+
+- `main.dart` — головний екран застосунку та логіка перемикання світлої і темної тем.
+- `contact_card.dart` — окремий віджет для відображення контактної інформації.
+- `pubspec.yaml` — файл конфігурації проєкту та залежностей (у кореневій папці проєкту).
+- `README.md` — документація проєкту.
+## Hot Reload / Hot Restart
+
+Hot Reload дозволяє застосовувати зміни у програмному коді без повного перезапуску застосунку зі збереженням поточного стану.
+
+Hot Restart перезапускає Dart-застосунок та скидає його поточний стан.
+
+## Перевірка коду
+
+Для перевірки програмного коду виконано команду:
+
+```bash
+flutter analyze
+```
+
+Результат перевірки:
+
+```text
+No issues found!
+```
+
+Зауваження усунено. Статичний аналіз коду пройдено успішно.
+
+### Результат статичного аналізу
+
+![Flutter Analyze](docs/analyze.png)
